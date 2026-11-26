@@ -36,6 +36,7 @@ void main() {
       expect(patient.user.id, isNotNull);
       expect(patient.user.role, 'Patient');
     });
+    
     // ST-02: the patient logs in through the real app screens
     testWidgets('ST-02: Patient logs in and the main screen opens',
         (tester) async {
